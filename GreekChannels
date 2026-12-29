@@ -1,33 +1,33 @@
 #EXTM3U url-tvg="https://ext.greektv.app/epg/epg.xml.gz"
 #EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Animated-Flag-Greece.gif", 📺 ΕΘΝΙΚΑ 📺
 https://ellastvmax.gotdns.com/freetv/village-world/index.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/EPT1_logo_%282015%29.svg/180px-EPT1_logo_%282015%29.svg.png", ERT1 ᴴᴰ
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="ert1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/EPT1_logo_%282015%29.svg/180px-EPT1_logo_%282015%29.svg.png", ERT1 ᴴᴰ
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT1/default/index.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/50/%CE%95%CE%A1%CE%A42.png", ERT2 ᴴᴰ
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="ert2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/50/%CE%95%CE%A1%CE%A42.png", ERT2 ᴴᴰ
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERT2/default/index.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/EPT3_logo_%282015%29.svg/180px-EPT3_logo_%282015%29.svg.png", ERT3 ᴴᴰ
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="ert3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d3/EPT3_logo_%282015%29.svg/180px-EPT3_logo_%282015%29.svg.png", ERT3 ᴴᴰ
 https://ert-live.ascdn.broadpeak.io/bpk-tv/ERT3/default/index.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://i.imgur.com/UsyFADE.png", MEGA ᴴᴰ
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="mega" tvg-logo="https://i.imgur.com/UsyFADE.png", MEGA ᴴᴰ
 https://streamcdnh3-c98db5952cb54b358365984178fb898a.msvdn.net/live/S65837586/neDzj4HuSpPr/playlist.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ant1-gr.png", ANT1 ᴴᴰ
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="ant1" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/ant1-gr.png", ANT1 ᴴᴰ
 https://mcdn.antennaplus.gr/live/media0/Ant1/HLS/Ant1.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/alpha-tv-gr.png", ALPHA ᴴᴰ
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="alpha" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/alpha-tv-gr.png", ALPHA ᴴᴰ
 https://alphatvlive2.siliconweb.com/alphatvlive/live_abr/playlist.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/skai-tv-gr.png", SKAI ᴴᴰ
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="skai" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/skai-tv-gr.png", SKAI ᴴᴰ
 https://skai-live.siliconweb.com/media/cambria4/index.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/star-channel-gr.png", STAR ᴴᴰ
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="star" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/star-channel-gr.png", STAR ᴴᴰ
 https://livestar.siliconweb.com/media/star4/star4.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/open-tv-gr.png", OPEN BEYOND ᴴᴰ
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="open" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/open-tv-gr.png", OPEN BEYOND ᴴᴰ
 https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png", ERT COSMOS
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="ertcosmos" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b7/ERT_Cosmos_Logo_2026.svg/960px-ERT_Cosmos_Logo_2026.svg.png", ERT COSMOS
 http://hbbtv.ert.gr/stream.php/v/vid_ertworld_mpeg.2ts
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/greece/vouli-tv-gr.png", VOULI TV
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="vouli" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/greece/vouli-tv-gr.png", VOULI TV
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://i.ibb.co/QrSzNn6/31087.png", OMEGA
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="omega" tvg-logo="https://i.ibb.co/QrSzNn6/31087.png", OMEGA
 https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://cybc-live-c0d88c0c0329463880899f538858-629d3a6.aldryn-media.com/images/new_rik-sat-logo.original.png", RIK Sat
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="riksat" tvg-logo="https://cybc-live-c0d88c0c0329463880899f538858-629d3a6.aldryn-media.com/images/new_rik-sat-logo.original.png", RIK Sat
 https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/makedonia-tv-gr.png", MAK TV ᴴᴰ
+#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="mtv" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/makedonia-tv-gr.png", MAK TV ᴴᴰ
 http://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
 #EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/star-channel-gr.png", STAR INTERNATIONAL
 https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8
