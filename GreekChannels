@@ -36,7 +36,7 @@ https://ellastvmax.ath.cx/freetv/promo/index.m3u8
 https://ellastvmax.gotdns.com/freetv/village-world/index.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://scera.org/wp-content/uploads/2021/02/Cinema-classics-logo-square.png", CINEMA CLASSICS
 https://tv.mediacp.eu:8081/cinemaclassics/index.m3u8
-#EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/6liuaHm.png",ΙΩΝΙΑ TV 
+#EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/6liuaHm.png", ΙΩΝΙΑ TV 
 https://183.giatvcdn.com/ssh101/ssh101/tvioniathess/playlist.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://tinyurl.com/ur7me5f5", DIPOLO TV ᴴᴰ
 https://mcv3.streams.gr/stream/dipolotv/index.m3u8
@@ -44,9 +44,11 @@ https://mcv3.streams.gr/stream/dipolotv/index.m3u8
 https://183.giatvcdn.com/giatv/giatv-galaxygr/galaxygr/playlist.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/hsK68yd.png", DIAVATA
 https://183.giatvcdn.com/ssh101/ssh101/diavatatvweb/playlist.m3u8
+#EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/jnYZpBu.png", CHOICE TV
+https://eu1.streams.gr:8081/choicetv/index.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/8/87/Sierra_Logo_2014.png", SIERRA CHANNEL
 https://fr.crystalweb.net:1936/sierra/sierra/playlist.m3u8
-#EXTINF:-1 group-title="CINEMA" tvg-logo="https://babaktv.com/wp-content/uploads/2023/01/Groovy_TV.jpg", GROOVY TV
+#EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/ZYNQuf1.png", GROOVY TV
 https://web.onair-radio.eu/groovytv/groovytv/master.m3u8
 #EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-logo="https://shorturl.at/hMHqU", 🌐 NEWS 🌐
 https://ertflix-ertworld.siliconweb.com/mpegts/618618_3479286/master_mpegts.m3u8
