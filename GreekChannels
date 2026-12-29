@@ -42,6 +42,20 @@ https://183.giatvcdn.com/ssh101/ssh101/diavatatvweb/playlist.m3u8
 https://fr.crystalweb.net:1936/sierra/sierra/playlist.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://babaktv.com/wp-content/uploads/2023/01/Groovy_TV.jpg", GROOVY TV
 https://web.onair-radio.eu/groovytv/groovytv/master.m3u8
+#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-logo="https://shorturl.at/hMHqU", 🌐 NEWS 🌐
+https://ertflix-ertworld.siliconweb.com/mpegts/618618_3479286/master_mpegts.m3u8
+#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="ertnews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/ERTNEWS_LOGO.png/180px-ERTNEWS_LOGO.png", ERT NEWS
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
+#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="ertnews2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/ERTNEWS_LOGO.png/180px-ERTNEWS_LOGO.png", ERT NEWS 2
+https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews2/default/index.mpd
+#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="Euronews Greek" tvg-logo="https://www.driver-project.eu/wp-content/uploads/2018/06/euronews-logo.jpg", EURONEWS GR
+https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
+#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="naftemporiki" tvg-logo="https://i.imgur.com/LfQbGxa.png",ΝΑΥΤΕΜΠΟΡΙΚΗ TV
+https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
+#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="meganews" tvg-logo="https://i.imgur.com/Z3k7iA0.png", MEGA NEWS
+https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
+#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-logo="https://i.ibb.co/zGQpM3Y/download-7.png", PRO NEWS
+https://pro.free.hr:3887/live/pronewslive.m3u8
 #EXTINF:-1 group-title="ΚΥΠΡΙΑΚΑ" tvg-name="omega" tvg-logo="https://i.ibb.co/QrSzNn6/31087.png", OMEGA
 https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
 #EXTINF:-1 group-title="ΚΥΠΡΙΑΚΑ" tvg-name="riksat" tvg-logo="https://cybc-live-c0d88c0c0329463880899f538858-629d3a6.aldryn-media.com/images/new_rik-sat-logo.original.png", RIK Sat
@@ -142,20 +156,6 @@ http://pro.reott8k.xyz:80/play/live.php?mac=00:1A:79:EE:CD:F0&stream=842759&exte
 http://pro.reott8k.xyz:80/play/live.php?mac=00:1A:79:EE:CD:F0&stream=842753&extension=ts&play_token=97O4su8c64
 #EXTINF:-1 group-title="LIVE SPORTS" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/greece/nova-sports-start-gr.png", NO START ᴴᴰ
 http://pro.reott8k.xyz:80/play/live.php?mac=00:1A:79:EE:CD:F0&stream=842752&extension=ts&play_token=TH51dnR97i
-#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-logo="https://shorturl.at/hMHqU", 🌐 NEWS 🌐
-https://ertflix-ertworld.siliconweb.com/mpegts/618618_3479286/master_mpegts.m3u8
-#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="ertnews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/ERTNEWS_LOGO.png/180px-ERTNEWS_LOGO.png", ERT NEWS
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
-#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="ertnews2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/ERTNEWS_LOGO.png/180px-ERTNEWS_LOGO.png", ERT NEWS 2
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews2/default/index.mpd
-#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="Euronews Greek" tvg-logo="https://www.driver-project.eu/wp-content/uploads/2018/06/euronews-logo.jpg", EURONEWS GR
-https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
-#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="naftemporiki" tvg-logo="https://i.imgur.com/LfQbGxa.png",ΝΑΥΤΕΜΠΟΡΙΚΗ TV
-https://telmaco.ascdn.broadpeak.io/nafteboriki/default/index.m3u8
-#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="meganews" tvg-logo="https://i.imgur.com/Z3k7iA0.png", MEGA NEWS
-https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/playlist.m3u8
-#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-logo="https://i.ibb.co/zGQpM3Y/download-7.png", PRO NEWS
-https://pro.free.hr:3887/live/pronewslive.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Animated-Flag-Greece.gif", WEB TV
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-name="formediatv" tvg-logo="https://i.imgur.com/5fY0m97.png",FORMEDIA TV
