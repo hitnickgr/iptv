@@ -46,8 +46,6 @@ https://web.onair-radio.eu/groovytv/groovytv/master.m3u8
 https://ertflix-ertworld.siliconweb.com/mpegts/618618_3479286/master_mpegts.m3u8
 #EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="ertnews" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/ERTNEWS_LOGO.png/180px-ERTNEWS_LOGO.png", ERT NEWS
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews/default/index.m3u8
-#EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="ertnews2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/54/ERTNEWS_LOGO.png/180px-ERTNEWS_LOGO.png", ERT NEWS 2
-https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTNews2/default/index.mpd
 #EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="Euronews Greek" tvg-logo="https://www.driver-project.eu/wp-content/uploads/2018/06/euronews-logo.jpg", EURONEWS GR
 https://cdn-euronews.akamaized.net/live/eds/euronews-el/25068/index.m3u8
 #EXTINF:-1 group-title="ΕΙΔΗΣΕΙΣ" tvg-name="naftemporiki" tvg-logo="https://i.imgur.com/LfQbGxa.png",ΝΑΥΤΕΜΠΟΡΙΚΗ TV
