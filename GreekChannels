@@ -22,10 +22,6 @@ https://liveopen.siliconweb.com/openTvLive/liveopen/playlist.m3u8
 http://hbbtv.ert.gr/stream.php/v/vid_ertworld_mpeg.2ts
 #EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="vouli" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/greece/vouli-tv-gr.png", VOULI TV
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/VOULITV/default/index.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="omega" tvg-logo="https://i.ibb.co/QrSzNn6/31087.png", OMEGA
-https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
-#EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="riksat" tvg-logo="https://cybc-live-c0d88c0c0329463880899f538858-629d3a6.aldryn-media.com/images/new_rik-sat-logo.original.png", RIK Sat
-https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
 #EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="mtv" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/makedonia-tv-gr.png", MAK TV ᴴᴰ
 http://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
 #EXTINF:-1 group-title="ΕΘΝΙΚΑ" tvg-name="star" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/star-channel-gr.png", STAR INTERNATIONAL
@@ -46,6 +42,12 @@ https://183.giatvcdn.com/ssh101/ssh101/diavatatvweb/playlist.m3u8
 https://fr.crystalweb.net:1936/sierra/sierra/playlist.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://babaktv.com/wp-content/uploads/2023/01/Groovy_TV.jpg", GROOVY TV
 https://web.onair-radio.eu/groovytv/groovytv/master.m3u8
+#EXTINF:-1 group-title="ΚΥΠΡΙΑΚΑ" tvg-name="omega" tvg-logo="https://i.ibb.co/QrSzNn6/31087.png", OMEGA
+https://l1.cloudskep.com/omegatv/omcy/playlist.m3u8
+#EXTINF:-1 group-title="ΚΥΠΡΙΑΚΑ" tvg-name="riksat" tvg-logo="https://cybc-live-c0d88c0c0329463880899f538858-629d3a6.aldryn-media.com/images/new_rik-sat-logo.original.png", RIK Sat
+https://l3.cloudskep.com/cybcsat/abr/playlist.m3u8
+#EXTINF:-1 group-title="ΚΥΠΡΙΑKA" tvg-name="sigma" tvg-logo="https://i.imgur.com/VPkG0DA.png",SIGMA ΚΥΠΡΟΥ  
+https://ottstream4.primetel.com.cy/streaming-web/SigmaLive/playlist.m3u8 | https://sl3.sigmatv.com/hls/live.m3u8 | https://sl2.sigmatv.com/hls/live.m3u8 | https://sl1.sigmatv.com/hls/live.m3u8
 #EXTINF:-1 group-title="ΑΘΛΗΤΙΚΑ" tvg-logo="https://media.tenor.com/KwH4y0yi97wAAAAj/soccer-soccer-ball.gif", ⚽🎾 SPORTS 🎱🏀
 http://178.23.88.55/Eurosport_1/index.m3u8
 #EXTINF:-1 group-title="ΑΘΛΗΤΙΚΑ" tvg-logo="https://github.com/PseudoTV/PseudoTV_Logos/blob/master/E/Eurosport%20Uk.png?raw=true", EUROSPORT 1 
