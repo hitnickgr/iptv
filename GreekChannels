@@ -164,11 +164,11 @@ https://ant.32bit.gr:5443/live/streams/for123456.m3u8
 https://cdn5.smart-tv-data.com/regio/CreteTV/playlist.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-name="action24" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/greece/action-24-gr.png", ACTION24
 https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
-#EXTINF:-1 group-title="WEB TV" tvg-logo="https://upload.wikimedia.org/wikipedia/el/thumb/4/4e/Pontos_TV_Logo.jpg/895px-Pontos_TV_Logo.jpg", PONTOS TV
+#EXTINF:-1 group-title="WEB TV" tvg-name="pontostv" tvg-logo="https://upload.wikimedia.org/wikipedia/el/thumb/4/4e/Pontos_TV_Logo.jpg/895px-Pontos_TV_Logo.jpg", PONTOS TV
 https://rtmp.win:3842/live/recme1live.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-name="kontra" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/greece/kontra-channel-gr.png", KONTRA TV
 https://kontralive.siliconweb.com/live/kontratv/playlist.m3u8
-#EXTINF:-1 group-title="WEB TV" tvg-logo="https://i.imgur.com/arQe5qS.png", SYROS TV1
+#EXTINF:-1 group-title="WEB TV" tvg-name="syrostv1" tvg-logo="https://i.imgur.com/arQe5qS.png", SYROS TV1
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/best-tv-gr.png", BEST TV
 http://push-int.siliconweb.com/bestTV/stream/playlist.m3u8
