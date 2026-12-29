@@ -30,7 +30,7 @@ http://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
 https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://img1.picmix.com/output/stamp/thumb/4/0/8/8/2298804_31510.gif", 📽 CINEMA 🎬
 https://ellastvmax.gotdns.com/freetv/village-world/index.m3u8
-#EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/3Gy3JyZ.png",ELLAS WORLD
+#EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/3Gy3JyZ.png", ELLAS WORLD
 https://ellastvmax.ath.cx/freetv/promo/index.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/village-cinema-gr.png", VILAGE WORLD
 https://ellastvmax.gotdns.com/freetv/village-world/index.m3u8
@@ -164,9 +164,9 @@ http://pro.reott8k.xyz:80/play/live.php?mac=00:1A:79:EE:CD:F0&stream=842752&exte
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-name="syrostv1" tvg-logo="https://i.imgur.com/arQe5qS.png", SYROS TV1
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
-#EXTINF:-1 group-title="WEB TV" tvg-name="formediatv" tvg-logo="https://i.imgur.com/5fY0m97.png",FORMEDIA TV
+#EXTINF:-1 group-title="WEB TV" tvg-name="formediatv" tvg-logo="https://i.imgur.com/8FcJ2I9.png",FORMEDIA TV
 https://ant.32bit.gr:5443/live/streams/for123456.m3u8
-#EXTINF:-1 group-title="WEB TV" tvg-name="krhthtv" tvg-logo="https://i.imgur.com/7u8BIPU.png", ΚΡΗΤΗ TV
+#EXTINF:-1 group-title="WEB TV" tvg-name="krhthtv" tvg-logo="https://i.imgur.com/0MQ4G4n.png", ΚΡΗΤΗ TV
 https://cdn5.smart-tv-data.com/regio/CreteTV/playlist.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-name="action24" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/greece/action-24-gr.png", ACTION24
 https://actionlive.siliconweb.com/actionabr/actiontv/playlist.m3u8
