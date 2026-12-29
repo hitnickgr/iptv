@@ -157,6 +157,8 @@ https://c98db5952cb54b358365984178fb898a.msvdn.net/live/S99841657/NU0xOarAMJ5X/p
 https://pro.free.hr:3887/live/pronewslive.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/eb/Animated-Flag-Greece.gif", WEB TV
 https://eco.streams.ovh:1936/syrostv1/syrostv1/playlist.m3u8
+#EXTINF:-1 group-title="WEB TV" tvg-name="formediatv" tvg-logo="https://i.imgur.com/5fY0m97.png",FORMEDIA TV
+https://ant.32bit.gr:5443/live/streams/for123456.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-logo="https://i.imgur.com/7u8BIPU.png", ΚΡΗΤΗ TV
 https://cdn5.smart-tv-data.com/regio/CreteTV/playlist.m3u8
 #EXTINF:-1 group-title="WEB TV" tvg-logo="https://github.com/tv-logo/tv-logos/raw/main/countries/greece/action-24-gr.png", ACTION24
