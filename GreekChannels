@@ -30,10 +30,14 @@ http://mcdn.antennaplus.gr/live/media0/MAK/HLS/MAK.m3u8
 https://livestar.siliconweb.com/starvod/star_int/star_inthd.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://img1.picmix.com/output/stamp/thumb/4/0/8/8/2298804_31510.gif", 📽 CINEMA 🎬
 https://ellastvmax.gotdns.com/freetv/village-world/index.m3u8
+#EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/3Gy3JyZ.png",ELLAS WORLD
+https://ellastvmax.ath.cx/freetv/promo/index.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/greece/village-cinema-gr.png", VILAGE WORLD
 https://ellastvmax.gotdns.com/freetv/village-world/index.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://scera.org/wp-content/uploads/2021/02/Cinema-classics-logo-square.png", CINEMA CLASSICS
 https://tv.mediacp.eu:8081/cinemaclassics/index.m3u8
+#EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/6liuaHm.png",ΙΩΝΙΑ TV 
+https://183.giatvcdn.com/ssh101/ssh101/tvioniathess/playlist.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://tinyurl.com/ur7me5f5", DIPOLO TV ᴴᴰ
 https://mcv3.streams.gr/stream/dipolotv/index.m3u8
 #EXTINF:-1 group-title="CINEMA" tvg-logo="https://i.imgur.com/YgGSEeT.png", GALAXY TV
@@ -120,9 +124,9 @@ https://shorturl.at/VhCG5
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 #EXTINF:-1 group-title="ΑΘΛΗΤΙΚΑ" tvg-logo="https://images.bowl.com/bowl/media/legacy/uploadedimages/News/Other/BowlTVLarge.jpg", BOWLING TV
 https://jmp2.uk/plex-5e20b730f2f8d5003d739db7-6970fdabbde579fb71262401.m3u8
-#EXTINF:-1 group-title="ΑΘΛΗΤΙΚΑ" tvg-logo="https://raw.githubusercontent.com/maddazos/Greek-TV-Logos/refs/heads/main/ERT%20Sports%201.png", ERT SPORTS 1 
+#EXTINF:-1 group-title="ΑΘΛΗΤΙΚΑ" tvg-name="ertsports" tvg-logo="https://raw.githubusercontent.com/maddazos/Greek-TV-Logos/refs/heads/main/ERT%20Sports%201.png", ERT SPORTS 1 
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports1/default/index.m3u8
-#EXTINF:-1 group-title="ΑΘΛΗΤΙΚΑ" tvg-logo="https://raw.githubusercontent.com/maddazos/Greek-TV-Logos/refs/heads/main/ERT%20Sports%202.png", ERT SPORTS 2 
+#EXTINF:-1 group-title="ΑΘΛΗΤΙΚΑ" tvg-name="ertsports2" tvg-logo="https://raw.githubusercontent.com/maddazos/Greek-TV-Logos/refs/heads/main/ERT%20Sports%202.png", ERT SPORTS 2 
 https://ert-ucdn.broadpeak-aas.com/bpk-tv/ERTSports2/default/index.m3u8
 #EXTINF:-1 group-title="ΑΘΛΗΤΙΚΑ" tvg-logo="https://www.tvopen.gr/resources/images/a977b133-2c58-42fa-85e2-7b312a54c23f.jpg", OPEN SPORT 
 https://opentvlive2.siliconweb.com/tvopengames/live2_abr/playlist.m3u8
